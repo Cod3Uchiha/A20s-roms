@@ -12,7 +12,22 @@ This documents the installation that was completed on a Samsung Galaxy A20s usin
 - Package: `PE-Plus_A13-arm64-bgN-slim-vndklite_20251228.img.xz`
 - GSI type: ARM64 A/B, BG N Slim, VNDKLITE
 - Flashing method: Odin on a Windows PC, through the AP slot
-- Required companion image: empty `vbmeta.img`
+- Odin version used: Odin3 v3.14.4
+
+## Download links
+
+| File / tool | Download |
+|---|---|
+| Pixel Experience Plus GSI archive | [Download PE-Plus A13 ARM64 BG N Slim VNDKLITE (28 Dec 2025)](https://github.com/ChonDoit/treble_peplus_patches/releases/download/v20251228/PE-Plus_A13-arm64-bgN-slim-vndklite_20251228.img.xz) |
+| Pixel Experience Plus release page | [View all release assets](https://github.com/ChonDoit/treble_peplus_patches/releases/tag/v20251228) |
+
+**Verified archive SHA-256:**
+
+```text
+715da387895deec96e6e0a3fdd5d35198d87fba3e2080a20f5ee83c7d433e152
+```
+
+The installation also used `vbmeta.img` and Odin3 v3.14.4. Their original download URLs were not recorded in the installation conversation, so no unverified download links are supplied for those files.
 
 > This is a record of the successful setup described by the repository owner. GSI compatibility can vary by exact A20s model, firmware and Odin version. Back up personal data first. Unlocking the bootloader and formatting data erase user data.
 
@@ -41,7 +56,9 @@ This documents the installation that was completed on a Samsung Galaxy A20s usin
 
 ### Step 3 — Download the Pixel Experience Plus GSI
 
-Download this exact package:
+Download the exact archive from the [direct GitHub release asset](https://github.com/ChonDoit/treble_peplus_patches/releases/download/v20251228/PE-Plus_A13-arm64-bgN-slim-vndklite_20251228.img.xz).
+
+Filename:
 
 ```text
 PE-Plus_A13-arm64-bgN-slim-vndklite_20251228.img.xz
@@ -63,14 +80,14 @@ system.img.ext4
 
 ### Step 5 — Prepare vbmeta
 
-1. Obtain an **empty vbmeta image** intended for disabling Android Verified Boot verification on this device.
+1. Use the empty `vbmeta.img` file prepared for this installation.
 2. Name it exactly:
 
 ```text
 vbmeta.img
 ```
 
-Do not substitute a random vbmeta image from another phone or firmware. The system image and vbmeta image must both be included in the Odin package.
+The original download URL for this file was not captured, so verify its provenance before reusing it. Do not substitute a random vbmeta image from another phone or firmware. The system image and vbmeta image must both be included in the Odin package.
 
 ### Step 6 — Arrange the Odin package files
 
@@ -99,7 +116,7 @@ Run that command from inside the `A20s_GSI` folder. The resulting TAR should con
 
 ### Step 8 — Flash with Odin
 
-1. Open Odin on the PC.
+1. Open Odin3 v3.14.4 on the PC.
 2. Wait for Odin to detect the phone; the ID:COM area should indicate a connected device.
 3. Select the **AP** button.
 4. Choose `A20s_PixelExperience.tar`.
