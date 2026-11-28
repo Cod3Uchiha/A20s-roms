@@ -18,6 +18,7 @@ This repository documents the Pixel Experience Plus Android 13 GSI installation 
 
 - [Direct Pixel Experience Plus GSI download](https://github.com/ChonDoit/treble_peplus_patches/releases/download/v20251228/PE-Plus_A13-arm64-bgN-slim-vndklite_20251228.img.xz)
 - [Original GitHub release page](https://github.com/ChonDoit/treble_peplus_patches/releases/tag/v20251228)
+- [A20s empty vbmeta image (avbnull.img)](https://drive.google.com/file/d/16xBFnIqcYZd8N0zqdhIk8kd_Bi-Lbxw6/view?usp=sharing) — download it and rename it to `vbmeta.img` before creating the Odin TAR.
 
 **Verified archive SHA-256:**
 
@@ -25,7 +26,7 @@ This repository documents the Pixel Experience Plus Android 13 GSI installation 
 715da387895deec96e6e0a3fdd5d35198d87fba3e2080a20f5ee83c7d433e152
 ```
 
-The installation also requires the correct empty `vbmeta.img`. Its original download URL was not recorded, so this repository does not provide an unverified link. The original Odin download URL was also not recorded.
+The vbmeta download is linked from the [Samsung Galaxy A20s GSI installation notes](https://github.com/phhusson/treble_experimentations/wiki/Samsung-Galaxy-A20s). Odin3 v3.14.4 was used, but the original Odin download URL was not recorded.
 
 ## Important
 
