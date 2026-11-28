@@ -23,16 +23,14 @@ Compatibility is specific to the tested model and firmware. The A20s community d
 
 1. **Pixel Experience Plus GSI:** [Download the exact archive](https://github.com/ChonDoit/treble_peplus_patches/releases/download/v20251228/PE-Plus_A13-arm64-bgN-slim-vndklite_20251228.img.xz)
 2. **Release page:** [PE-Plus release v20251228](https://github.com/ChonDoit/treble_peplus_patches/releases/tag/v20251228)
-3. **Odin:** Odin3 v3.14.4 was used. The original download URL was not saved, so obtain Odin from a source you trust.
-4. **Empty vbmeta:** You need the empty `vbmeta.img` used to disable AVB verification. Its original download URL was not saved. Do not use a random vbmeta image or one from a different device.
+3. **Empty vbmeta image for the A20s:** [Download avbnull.img from the A20s GSI guide (Google Drive)](https://drive.google.com/file/d/16xBFnIqcYZd8N0zqdhIk8kd_Bi-Lbxw6/view?usp=sharing). After downloading, rename the file to exactly `vbmeta.img` for the Odin TAR package. The A20s guide identifies this as the empty vbmeta image used to disable secure-boot verification.
+4. **Odin:** Odin3 v3.14.4 was used. The original download URL was not saved, so obtain Odin from a source you trust.
 
 SHA-256 of the downloaded GSI archive:
 
 ```
 715da387895deec96e6e0a3fdd5d35198d87fba3e2080a20f5ee83c7d433e152
 ```
-
-Verify the checksum before extracting if possible.
 
 ## Before you begin
 
@@ -86,16 +84,16 @@ system.img.ext4
 4. Check that Windows has not hidden the extension and produced a name such as `system.img.ext4.img`.
 5. Keep the original downloaded archive until the phone boots successfully.
 
-## Step 5 — Prepare vbmeta
+## Step 5 — Download and prepare vbmeta
 
-1. Place the correct empty `vbmeta.img` in the same working folder.
-2. Make sure its filename is exactly:
+1. Download the A20s empty vbmeta image: [avbnull.img (Google Drive)](https://drive.google.com/file/d/16xBFnIqcYZd8N0zqdhIk8kd_Bi-Lbxw6/view?usp=sharing).
+2. Rename the downloaded file from `avbnull.img` to exactly:
 
 ```
 vbmeta.img
 ```
 
-The required vbmeta is an empty AVB-disabling image, not a random vbmeta extracted from another phone. The original source used during this installation was not recorded; if you cannot verify the file, do not flash it.
+3. Do not use a random vbmeta image from another phone. This download is linked from the Samsung Galaxy A20s GSI installation notes.
 
 ## Step 6 — Create the Odin TAR package
 
@@ -169,7 +167,7 @@ The A20s community GSI instructions also describe performing a factory reset/cac
 - Recheck the exact model and Android 11 firmware base.
 - Confirm that the GSI is the ARM64 A/B VNDKLITE build listed above.
 - Check the system image filename and TAR contents.
-- Confirm that vbmeta is the correct empty AVB-disabling image.
+- Confirm that the vbmeta file is the A20s empty image linked above and renamed to `vbmeta.img`.
 - If the phone remains unbootable, restore the correct stock firmware for the exact model and binary level.
 
 ### The phone starts but a feature does not work
@@ -178,7 +176,7 @@ GSI compatibility is not identical to stock firmware. Hardware and software feat
 ## References
 
 - [TrebleDroid — Samsung Galaxy A20s GSI installation notes](https://github.com/trebleDroid/treble_experimentations/wiki/Samsung-Galaxy-A20s)
-- [Galaxy A20s device information and flashing notes](https://github.com/GalaxyA20s)
+- [Original A20s GSI instructions and avbnull.img download source](https://github.com/phhusson/treble_experimentations/wiki/Samsung-Galaxy-A20s)
 - [Pixel Experience Plus release used](https://github.com/ChonDoit/treble_peplus_patches/releases/tag/v20251228)
 
 This is an unofficial community GSI procedure, not an official Samsung firmware installation or an official Pixel Experience build for the Galaxy A20s.
